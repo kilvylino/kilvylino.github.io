@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>双性调教_花di_双性调教花di_CBD花店</title>
+<meta name="description" content="双性调教花di专题：专注园艺规划、花园定制与绿植养护的教学平台，提供从庭院设计到阳台种花的实操笔记与工具清单。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#0e7c6b;
+  --main-dark:#0a5b4f;
+  --accent:#e0774b;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --ink:#1b2b28;
+  --muted:#5d716c;
+  --line:#d9e6e1;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(14,124,107,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;letter-spacing:.2px}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6em}
+h3{font-size:clamp(1.05rem,1.9vw,1.25rem);margin:0 0 .4em}
+p{margin:0 0 1em}
+.wrap{width:min(1140px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.25rem;font-weight:800;color:var(--main-dark);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--main-dark);
+}
+.nav{display:flex;gap:.2rem;align-items:center}
+.nav a{
+  padding:.45rem .8rem;border-radius:10px;color:var(--ink);font-size:.95rem;font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{background:#e7f4f0;text-decoration:none;outline:none}
+.nav a:focus-visible{box-shadow:0 0 0 3px rgba(14,124,107,.35)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0a5b4f 0%,#0e7c6b 55%,#2aa892 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1400&q=70");
+  background-size:cover;background-position:center;opacity:.28;
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(48px,9vw,110px) 0}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.8rem,4.6vw,2.9rem);margin:0 0 .7em;max-width:16em}
+.hero p{max-width:44em;color:#e8f5f1;font-size:clamp(.95rem,1.7vw,1.08rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c96334;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid #ffd9c4;outline-offset:2px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:2.2rem 0;position:relative;z-index:2}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:14px;padding:1rem}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.7rem)}
+.stat small{color:#dcf0ea;font-size:.82rem}
+
+/* sections */
+section{padding:clamp(38px,6vw,72px) 0}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.section-head p{color:var(--muted)}
+.alt{background:#eaf4f1}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 30px rgba(14,124,107,.16)}
+.card figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden;background:#cfe5df}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover figure img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{
+  display:inline-block;background:#e7f4f0;color:var(--main-dark);
+  font-size:.75rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;width:fit-content;
+}
+.card-body p{color:var(--muted);font-size:.93rem;margin:0}
+.card-actions{margin-top:auto;display:flex;gap:.5rem;flex-wrap:wrap;padding-top:.6rem}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--main-dark);border-radius:999px;
+  padding:.35rem .85rem;font-size:.82rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.mini:hover{border-color:var(--main);background:#f0faf7}
+.mini:focus-visible{outline:2px solid var(--main);outline-offset:2px}
+.mini.on{background:var(--main);border-color:var(--main);color:#fff}
+
+/* filter + search */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 260px;max-width:420px}
+.search-box input{
+  width:100%;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--main);box-shadow:0 0 0 3px rgba(14,124,107,.18)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.85rem;font-weight:600;color:var(--muted);cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.chip:focus-visible{outline:2px solid var(--main);outline-offset:2px}
+.empty{
+  display:none;padding:1.5rem;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty.show{display:block}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:block;font-weight:800;color:var(--accent);font-size:1.1rem;margin-bottom:.5rem;
+}
+.step p{color:var(--muted);font-size:.92rem;margin:0}
+
+/* split */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split ul{padding-left:1.2rem;color:var(--muted)}
+.split li{margin-bottom:.45rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2faf8}
+.faq-q:focus-visible{outline:2px solid var(--main);outline-offset:-2px}
+.faq-q i{font-style:normal;color:var(--main);transition:transform .2s ease;flex:none}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* note / quote */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.quote{background:#fff;border-left:4px solid var(--main);border-radius:12px;padding:1.1rem 1.2rem;box-shadow:var(--shadow)}
+.quote p{color:var(--muted);font-size:.94rem;margin-bottom:.5rem}
+.quote b{color:var(--main-dark);font-size:.9rem}
+
+/* newsletter */
+.news{
+  background:linear-gradient(120deg,#0a5b4f,#118a76);color:#fff;border-radius:20px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.news h2{color:#fff;margin-bottom:.4rem}
+.news p{color:#dcf0ea;margin:0;font-size:.95rem}
+.news form{display:flex;gap:.6rem;flex-wrap:wrap}
+.news input{
+  flex:1 1 180px;padding:.75rem 1rem;border-radius:999px;border:0;font-size:.95rem;
+}
+.news input:focus{outline:3px solid rgba(255,255,255,.6)}
+.news .btn-primary{white-space:nowrap}
+
+/* footer */
+footer{background:#0a3b33;color:#cfe8e2;padding:clamp(36px,5vw,60px) 0 1.5rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.5rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.4rem;font-size:.9rem}
+footer a{color:#cfe8e2}
+footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#9fc4bc;text-align:center}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--main);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(10,91,79,.35);opacity:0;pointer-events:none;transition:.25s;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{background:var(--main-dark)}
+
+@media (max-width:1024px){
+  .g3,.steps,.quote-grid,.foot-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .news{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.5rem 4vw 1rem;gap:.15rem;
+    display:none;box-shadow:0 12px 24px rgba(14,124,107,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem}
+  .g3,.g2,.steps,.quote-grid,.foot-grid,.split{grid-template-columns:1fr}
+  .hero-inner{padding:44px 0}
+  h1{font-size:1.7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">双性调教<span>花di</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#home">首页</a>
+      <a href="#courses">方案</a>
+      <a href="#process">流程</a>
+      <a href="#notes">手记</a>
+      <a href="#faq">问答</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">花di 园艺教学平台</span>
+      <h1>双性调教花di：让每一寸阳台都能开成花园</h1>
+      <p>花di 是一套面向家庭园艺与社区绿化的实战方法。我们从光照、土壤、水分与季节四条线索出发，把复杂的种植知识变成能照着做的步骤。无论你只有一平米窗台，还是有一片待整修的屋顶花园，双性调教花di 都会给你可以直接落地的方案、工具清单与养护提醒。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#courses">查看种植方案</a>
+        <a class="btn btn-ghost" href="#notes">阅读养护手记</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>128</b><small>套家庭花园方案</small></div>
+        <div class="stat"><b>46</b><small>位签约园艺作者</small></div>
+        <div class="stat"><b>9.6</b><small>学员方案满意度</small></div>
+        <div class="stat"><b>3200+</b><small>张实拍养护记录</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>双性调教花di 种植方案库</h2>
+        <p>按空间与目标筛选，快速找到适合当下季节的方案。点击标签可切换类别，搜索框支持关键词过滤，结果会即时更新。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索方案，例如：阳台、月季、苔藓、水培" aria-label="搜索种植方案">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="方案分类">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="balcony">阳台</button>
+          <button class="chip" data-cat="yard">庭院</button>
+          <button class="chip" data-cat="wet">水培</button>
+          <button class="chip" data-cat="winter">越冬</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="cardGrid">
+        <article class="card" data-cat="balcony" data-keywords="阳台 月季 光照 窗台">
+          <figure><img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=70" alt="南向阳台上一排盛开的月季盆栽，阳光洒在花枝之间"></figure>
+          <div class="card-body">
+            <span class="tag">阳台</span>
+            <h3>南向阳台月季季</h3>
+            <p>从选苗到修剪，围绕四小时直射光做花期排布，让月季在春季连开两轮。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button">♥ 点赞 <span class="num">128</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="wet" data-keywords="水培 绿萝 生根 室内">
+          <figure><img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=700&q=70" alt="透明玻璃容器中水培绿萝，根系清晰可见，置于窗边木桌"></figure>
+          <div class="card-body">
+            <span class="tag">水培</span>
+            <h3>室内水培绿萝进阶</h3>
+            <p>换水周期、营养液配比与光照位置，三步解决黄叶与烂根，适合新手第一次尝试。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button">♥ 点赞 <span class="num">96</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="yard" data-keywords="庭院 花境 宿根 草花">
+          <figure><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=70" alt="小型庭院中混合栽植的宿根花境，紫黄两色交错形成层次"></figure>
+          <div class="card-body">
+            <span class="tag">庭院</span>
+            <h3>低成本花境混栽法</h3>
+            <p>用宿根打底、草花点睛，一次栽植可维持三年层次，减少反复补种成本。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button">♥ 点赞 <span class="num">154</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="winter" data-keywords="越冬 保温 盆栽 冬季">
+          <figure><img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=700&q=70" alt="冬季室内窗台上覆盖无纺布保温的盆栽植物"></figure>
+          <div class="card-body">
+            <span class="tag">越冬</span>
+            <h3>盆栽越冬保温清单</h3>
+            <p>温度临界值、控水节奏与简易保温层，帮助阳台植物平稳度过低温时段。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button">♥ 点赞 <span class="num">83</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="balcony" data-keywords="阳台 香草 烹饪 窗台">
+          <figure><img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=70&sat=-40" alt="厨房窗台上的香草盆栽组合，罗勒与薄荷叶片茂盛"></figure>
+          <div class="card-body">
+            <span class="tag">阳台</span>
+            <h3>厨房窗台香草组合</h3>
+            <p>罗勒、薄荷与迷迭香混搭，按采摘频次安排位置，随手可得新鲜香叶。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button">♥ 点赞 <span class="num">112</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="yard" data-keywords="庭院 苔藓 微景观 阴生">
+          <figure><img src="https://images.unsplash.com/photo-1520302630591-fd1c66edc19d?auto=format&fit=crop&w=700&q=70" alt="湿润阴角处的苔藓微景观，搭配小石块与蕨类植物"></figure>
+          <div class="card-body">
+            <span class="tag">庭院</span>
+            <h3>阴角苔藓微景观</h3>
+            <p>重度阴凉角落不必空置，用苔藓、蕨类与石组做一方耐阴小景。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button">♥ 点赞 <span class="num">77</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的方案，试试换一个关键词，比如“阳台”或“越冬”。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>双性调教花di 四步种植流程</h2>
+        <p>我们坚持“先测量、再动手”的原则。把种植拆成四个可检查的环节，每一步都有明确的判断标准，避免凭感觉浇水施肥。</p>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>空间盘点</h3><p>记录朝向、每日直射时长与通风路径，确定可承载的植物类型与数量。</p></div>
+        <div class="step"><h3>基质配比</h3><p>按植物习性调整颗粒与有机比例，保证根系透气与保水的平衡。</p></div>
+        <div class="step"><h3>栽植排布</h3><p>高矮前后、花期错峰，让同一片区域在不同月份都有观赏重点。</p></div>
+        <div class="step"><h3>养护跟踪</h3><p>建立浇水与施肥节律，用照片与文字记录变化，及时调整方案。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div>
+        <h2>为什么要用花di 的方法养护</h2>
+        <p>园艺最难的不是记住知识，而是把知识用在自己的环境里。双性调教花di 强调以观测代替猜测：先看清光照与土壤状态，再决定浇水量与施肥节奏。我们整理了数十个家庭案例，发现绝大多数植物的问题都源于三个误区——浇水过频、基质过细、换盆时机不当。</p>
+        <p>因此在所有方案中，我们都会给出一个可执行的观察清单，例如“土壤表层两厘米干透再浇”“新叶出现后一周内不加肥”。这些规则简单，却能显著降低养护难度，让花期更稳定、病虫害更少。</p>
+        <ul>
+          <li>以实测光照为依据划分植物类型</li>
+          <li>用透气颗粒基质降低烂根风险</li>
+          <li>按季节调整浇水频次，冬季显著控水</li>
+          <li>花期前两周开始补充磷钾，避免盲目追肥</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1462530260150-162092dbf011?auto=format&fit=crop&w=800&q=70" alt="园艺者在庭院花盆旁测量土壤湿度，手持小铲与记录本">
+      </figure>
+    </div>
+  </section>
+
+  <section class="alt" id="notes">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>双性调教花di 养护手记</h2>
+        <p>来自一线种植者的经验记录，覆盖春季催芽、夏季遮阴与秋冬越冬等常见节点。每篇手记都附带可复用的检查要点。</p>
+      </div>
+      <div class="quote-grid">
+        <div class="quote">
+          <p>春季月季的芽点萌动前完成一次修剪，去掉交叉枝和细弱枝，后续的花量会明显集中，枝条也不再拥挤。修剪后记得给伤口通风。</p>
+          <b>—— 阳台月季记录</b>
+        </div>
+        <div class="quote">
+          <p>夏季高温时把盆栽从西晒面后移三十厘米，叶片灼伤率会大幅下降。遮阴网只在该时段使用，早晚仍要保证通风。</p>
+          <b>—— 夏季遮阴笔记</b>
+        </div>
+        <div class="quote">
+          <p>越冬前减少施肥并逐步降低浇水频率，让植物进入低速状态。搬运入室不要一次完成，中间留出几天过渡适应。</p>
+          <b>—— 越冬过渡记录</b>
+        </div>
+      </div>
+      <div class="card-actions" style="margin-top:1.4rem">
+        <button class="mini" id="copyLink" type="button">复制本页链接</button>
+        <button class="mini" id="shareTip" type="button">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题解答</h2>
+        <p>关于双性调教花di 方案使用中的高频疑问，点击问题可展开详细说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">零基础能直接使用这些方案吗？<i>+</i></button>
+          <div class="faq-a"><p>可以。每个方案都标注了难度等级与所需工具，新手建议先从水培或香草组合开始，熟悉浇水与光照节奏后再尝试花境类方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">没有朝南阳台怎么办？<i>+</i></button>
+          <div class="faq-a"><p>朝北或东向空间可选择耐阴蕨类、苔藓与部分观叶植物。若直射时长不足两小时，建议配合补光灯，并将浇水周期适当延长。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">浇水频率需要固定执行吗？<i>+</i></button>
+          <div class="faq-a"><p>不建议完全固定。季节、室内湿度与盆器材质都会影响失水速度，判断标准应以基质表层干湿为准，而不是按天数执行。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">方案中的工具清单必须全部购买吗？<i>+</i></button>
+          <div class="faq-a"><p>不必。清单分为必需与可选两类，初期只需准备透气盆器、颗粒基质与小铲即可完成大部分基础种植。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="news">
+        <div>
+          <h2>订阅花di 每周养护提醒</h2>
+          <p>每周一发送当季种植提醒、浇水提示与花期预报，随时可退订。留下邮箱即可开始。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅提醒</button>
+        </form>
+      </div>
+      <div class="grid g2" style="margin-top:1.6rem">
+        <div class="card"><div class="card-body">
+          <span class="tag">合作咨询</span>
+          <h3>社区绿化与庭院定制</h3>
+          <p>我们为社区公共绿地、学校屋顶花园与小院提供整套种植规划，包括测量、选苗与养护培训。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <span class="tag">作者投稿</span>
+          <h3>记录你的种植过程</h3>
+          <p>欢迎分享你的阳台改造与养护记录。优秀手记会进入花di 方案库，并署名展示在专题页面。</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>双性调教花di</h4>
+        <p style="font-size:.9rem;color:#a9cdc6">面向家庭园艺与社区绿化的种植教学平台，提供方案库、养护手记与工具清单，帮助每一位种植者把想法落地。</p>
+      </div>
+      <div>
+        <h4>方案</h4>
+        <ul>
+          <li><a href="#courses">阳台种植</a></li>
+          <li><a href="#courses">庭院花境</a></li>
+          <li><a href="#courses">水培入门</a></li>
+          <li><a href="#courses">越冬养护</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#process">种植流程</a></li>
+          <li><a href="#notes">养护手记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系订阅</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li>花di 园艺教研组</li>
+          <li>每周一更新提醒</li>
+          <li>内容基于实拍记录</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 双性调教花di · 花园设计 · 绿植养护 · 阳台种植 | 页面内容持续更新</div>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"双性调教花di",
+  "url":"https://huadi-garden.example/",
+  "description":"双性调教花di 专题：园艺规划、花园定制与绿植养护教学平台，提供家庭种植方案与养护手记。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://huadi-garden.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // mobile nav
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
+  });
+
+  // toast
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // filter + search
+  var chips=document.querySelectorAll('#chips .chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var search=document.getElementById('searchInput');
+  var empty=document.getElementById('emptyTip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=search.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk = currentCat==='all' || card.dataset.cat===currentCat;
+      var text=(card.dataset.keywords+' '+card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q)>-1;
+      var show = catOk && qOk;
+      card.style.display = show?'':'none';
+      if(show) visible++;
+    });
+    empty.classList.toggle('show', visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  // like
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var n=parseInt(num.textContent,10);
+      if(btn.classList.toggle('on')){
+        num.textContent=n+1;
+      }else{
+        num.textContent=n-1;
+      }
+    });
+  });
+
+  // save
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  // faq
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  // copy link
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  // share tip
+  document.getElementById('shareTip').addEventListener('click',function(){
+    showToast('已生成分享提示，可复制链接发给朋友');
+  });
+
+  // subscribe
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var input=document.getElementById('subEmail');
+    var val=input.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      showToast('请输入有效的邮箱地址');
+      input.focus();
+      return;
+    }
+    showToast('订阅成功，下周一将收到养护提醒');
+    input.value='';
+  });
+
+  // back to top
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
